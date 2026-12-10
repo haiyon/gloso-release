@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gloso — Releases</title>
+  <meta name="description" content="macOS downloads, checksums, and software updates for Gloso." />
+  <link rel="alternate" type="application/rss+xml" title="Gloso Sparkle Appcast" href="./appcast.xml" />
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f5f5f7;
+      --card: #ffffff;
+      --text: #1d1d1f;
+      --muted: #6e6e73;
+      --border: rgba(0, 0, 0, 0.08);
+      --accent: #0071e3;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1115;
+        --card: #181b22;
+        --text: #f5f5f7;
+        --muted: #a1a1a6;
+        --border: rgba(255, 255, 255, 0.12);
+        --accent: #2997ff;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      padding: 40px 20px;
+    }
+    .container { max-width: 760px; margin: 0 auto; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 32px;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.04);
+    }
+    h1 { margin: 0 0 8px; font-size: 28px; letter-spacing: -0.02em; }
+    .subtitle { margin: 0 0 24px; color: var(--muted); font-size: 15px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 18px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+    .btn.primary { background: var(--accent); border-color: transparent; color: #ffffff; }
+    .meta { font-size: 13px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <section class="card">
+      <h1>Gloso for macOS</h1>
+      <p class="subtitle">
+        Local-first macOS toolkit for screen capture, non-destructive markup, Rust image optimization, offline OCR &amp; translation, and Card Studio.
+      </p>
+      <div class="actions">
+        <a class="btn primary" href="https://github.com/haiyon/gloso-release">View Releases</a>
+        <a class="btn" href="./appcast.xml">Sparkle Appcast</a>
+      </div>
+      <p class="meta">
+        macOS 12.0+ (Apple Silicon &amp; Intel) · Developer ID signed &amp; Apple notarized
+      </p>
+    </section>
+  </main>
+</body>
+</html>

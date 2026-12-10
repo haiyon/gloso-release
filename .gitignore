@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Release binaries belong in GitHub Releases, not Git history
+*.dmg
+*.pkg
+*.zip
+*.tar.gz
+*.sha256
+*.sig
+*.app/

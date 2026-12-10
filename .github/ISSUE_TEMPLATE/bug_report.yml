@@ -1,0 +1,33 @@
+name: Bug Report
+description: Report a bug or unexpected behavior in Gloso
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Gloso Version & Build
+      description: Found in Gloso → About Gloso (e.g. 1.0.0 (2026113007))
+      placeholder: "1.0.0 (2026113007)"
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS Version & Architecture
+      placeholder: "macOS 15.2 (Apple Silicon)"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Clear description of the issue and steps to reproduce.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: false

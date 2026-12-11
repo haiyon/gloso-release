@@ -11,7 +11,7 @@ All notable releases of **Gloso** for macOS are documented in this file.
 - **Offline OCR, Translation & Speech**: Extract text from anywhere on screen, translate selections or typed text offline, view pronunciation guides for Chinese, Japanese, and Korean, and listen with adjustable speech playback.
 - **Unified Library & Floating Previews**: Organize images, videos, audio, PDFs, fonts, design files, and code snippets with tags, ratings, notes, color sorting, duplicate detection, and always-on-top pinned previews.
 - **Card Studio & Collage**: Turn screenshots, code snippets, and quotes into polished Retina PNG cards or stitched collages with customizable templates and backgrounds.
-- **Cloud Storage & Extensions**: Connect Cloudflare R2, AWS S3, Alibaba Cloud OSS, Tencent Cloud COS, Backblaze B2, or WebDAV to upload, share links, and sync folders, plus install lightweight extensions.
+- **Cloud Storage & Extensions**: Connect Cloudflare R2, AWS S3, Alibaba Cloud OSS, Tencent Cloud COS, Backblaze B2, WebDAV, or SMB local network shares to browse, preview, upload, share links, and sync folders, plus install lightweight extensions.
 - **Native macOS & One-Time Pro**: Designed for macOS with Launch at Login, automatic updates, and a one-time perpetual Pro license covering all features.
 
 ### 简体中文
@@ -21,5 +21,5 @@ All notable releases of **Gloso** for macOS are documented in this file.
 - **离线识字、翻译与朗读**：随时截取屏幕文字或划词翻译，离线可用；支持中日韩注音/拼音提示、关键词拆解与可调速语音朗读。
 - **全能素材库与置顶预览**：集中管理图片、视频、音频、PDF、字体、设计稿与代码片段，支持标签、星标评分、颜色筛选、重复文件识别以及悬浮置顶预览。
 - **卡片工坊与拼图**：将截图、代码片段或文字摘录快速排版为高清分享卡片或长拼图，内置多种背景与尺寸模板。
-- **多云存储与扩展能力**：支持 Cloudflare R2、AWS S3、阿里云 OSS、腾讯云 COS、Backblaze B2 及 WebDAV 上传与文件夹同步，并可扩展更多实用工具。
+- **多云存储与扩展能力**：支持 Cloudflare R2、AWS S3、阿里云 OSS、腾讯云 COS、Backblaze B2、WebDAV 及 SMB 局域网共享，支持对象预览、链接分享与文件夹同步，并可扩展更多实用工具。
 - **原生体验与一次买断**：贴合 macOS 原生设计，支持开机自启动与应用内自动更新；一次购买 Gloso Pro 即可永久解锁全部功能。

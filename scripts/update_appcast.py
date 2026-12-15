@@ -48,7 +48,7 @@ def main() -> None:
     parser.add_argument("--signature", required=True, help="Sparkle EdDSA signature from sign_update")
     parser.add_argument("--length", required=True, type=int, help="Asset byte size")
     parser.add_argument("--min-macos", default="12.0", help="Minimum macOS version (default: 12.0)")
-    parser.add_argument("--release-url", default="", help="GitHub Release tag URL")
+    parser.add_argument("--release-url", default="https://gloso.app/download", help="Release page URL (default: https://gloso.app/download)")
     parser.add_argument("--pub-date", default="", help="RFC 2822 pubDate (defaults to now)")
     parser.add_argument("--notes-html", default="", help="HTML release notes snippet")
     args = parser.parse_args()

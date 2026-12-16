@@ -1,20 +1,29 @@
 # Gloso for macOS
 
-A fast, local-first macOS toolkit for screen capture, image and video optimization, offline text recognition and translation, asset organization, and shareable cards.
+A fast, local-first macOS toolkit for screen capture, image and video optimization, offline OCR and translation, unified Library organization, cloud storage, and shareable cards.
 
-集截屏标注、图片与视频压缩、离线识字翻译、素材库管理与分享卡片制作于一体的原生 macOS 效率工具。
+## Download
 
-## Download / 下载安装
+- **Website**: [gloso.app/download](https://gloso.app/download)
+- **Direct Download (Cloudflare R2)**: `https://dl.gloso.app/release/` (`latest.dmg` · `latest.dmg.sha256` · `appcast.xml`)
+- **Standalone CLI**: `https://dl.gloso.app/lumis/`
+- **GitHub Releases Mirror**: Download signed `.dmg` installers and SHA-256 checksums from the [Releases](https://github.com/haiyon/gloso-release/releases) tab
+- **Requirements**: macOS 12.0 or later (Apple Silicon & Intel)
+- **Signing & Updates**: Signed with Developer ID, notarized by Apple, and updated automatically via Sparkle
 
-- **Website / 官网下载**: [gloso.app/download](https://gloso.app/download)
-- **Direct Download / 直链下载 (Cloudflare R2)**: `https://dl.gloso.app/release/` (`Gloso-latest.dmg` · `appcast.xml`)
-- **CLI / 命令行工具**: `https://dl.gloso.app/lumis/`
-- **GitHub Mirror / 回退镜像**: Download the latest `.dmg` installer from the **Releases** tab on [github.com/haiyon/gloso-release](https://github.com/haiyon/gloso-release)
-- **Requirements / 系统要求**: macOS 12.0 or later (Apple Silicon & Intel)
-- **Safety / 安全认证**: Signed and notarized by Apple, with built-in automatic updates
+## Highlights
 
-## Links / 相关链接
+- **Screen Capture & Markup**: Area, window, and scrolling capture with non-destructive blur, mosaic, arrows, step numbers, text, crop, and one-click Privacy Scan.
+- **Image & Video Optimization**: Local AVIF, WebP, PNG, JPEG, GIF, and HEIC compression with batch queues, watched folders, metadata stripping, video compression, and Video-to-GIF.
+- **Offline OCR, Translation & Speech**: On-screen text extraction and offline translation with CJK pronunciation guides and adjustable speech playback.
+- **Unified Library & Floating Previews**: Organize images, videos, audio, PDFs, fonts, design files, and code snippets with built-in Categories (free and enabled by default), tags, collections, ratings, color filtering, duplicate detection, and always-on-top pinned previews.
+- **Card Studio & Collage**: Turn screenshots, code snippets, and quotes into Retina PNG cards or multi-cell collages.
+- **Cloud Storage & Extensions**: Connect Cloudflare R2, AWS S3, Alibaba Cloud OSS, Tencent Cloud COS, Backblaze B2, WebDAV, or SMB shares for browsing, previews, uploads, and folder sync, alongside sandboxed extensions.
 
-- **What's New / 更新日志**: [CHANGELOG.md](./CHANGELOG.md)
-- **Security / 安全政策**: [SECURITY.md](./SECURITY.md)
-- **Feedback / 问题反馈**: Share bug reports or feature requests in the **Issues** tab
+## Links
+
+- **Website**: [gloso.app](https://gloso.app)
+- **Changelog**: [CHANGELOG.md](./CHANGELOG.md)
+- **Security**: [SECURITY.md](./SECURITY.md)
+- **Contact**: [hello@gloso.app](mailto:hello@gloso.app)
+- **Feedback & Issues**: Report bugs or request features in the **Issues** tab

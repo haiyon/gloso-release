@@ -2,6 +2,12 @@
 
 All notable releases of Gloso for macOS are documented in this file.
 
+## [1.0.2] - 2026-12-17
+
+### Improved
+
+- **Updates**: Improved the app update mechanism and reliability.
+
 ## [1.0.1] - 2026-12-17
 
 ### Added

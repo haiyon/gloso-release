@@ -2,6 +2,22 @@
 
 All notable releases of Gloso for macOS are documented in this file.
 
+## [1.0.1] - 2026-12-17
+
+### Added
+
+- **Manage Permissions Window**: Standalone permissions guide aligned beside System Settings with drag-and-drop assistance.
+
+### Improved
+
+- **Storage Cleanup**: Consolidated library cleanup actions into a single Trash-recoverable menu under Settings → General → Storage.
+- **CLI Integration Settings**: Simplified install, update, and status controls under Settings → General.
+- **Syntax Highlighting**: Updated `lumis` to the latest version.
+
+### Fixed
+
+- Fixed a crash when opening the Manage Permissions window.
+
 ## [1.0.0] - 2026-12-16
 
 ### Added

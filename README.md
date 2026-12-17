@@ -7,7 +7,7 @@ A fast, local-first macOS toolkit for screen capture, image and video optimizati
 - **Website**: [gloso.app/download](https://gloso.app/download)
 - **Direct Download**: `https://dl.gloso.app/release/` (`latest.dmg` · `latest.dmg.sha256` · `appcast.xml`)
 - **GitHub Releases**: Download signed `.dmg` installers and `.sha256` checksums from the **Releases** tab on [github.com/haiyon/gloso-release](https://github.com/haiyon/gloso-release)
-- **Standalone CLI (`lumis`)**: Prebuilt binaries at `https://dl.gloso.app/lumis/` · Source repository: [haiyon/lumis](https://github.com/haiyon/lumis.git)
+- **Standalone CLI (`lumis`)**: Prebuilt binaries at `https://dl.gloso.app/lumis/` · Source: [haiyon/lumis](https://github.com/haiyon/lumis)
 - **Requirements**: macOS 12.0 or later (Apple Silicon & Intel)
 - **Signing & Updates**: Signed with Developer ID, notarized by Apple, and updated automatically via Sparkle
 

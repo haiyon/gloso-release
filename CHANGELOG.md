@@ -2,9 +2,31 @@
 
 All notable releases of Gloso for macOS are documented in this file.
 
+## [1.1.1] - 2026-12-19
+
+![Gloso 1.1.1 — Ignore Rules, Creative Presets & Sync Polish](/visuals/changelog-1.1.1.webp)
+
+### New
+
+- **Ignore Rules & Preset Templates**: Configure glob-based ignore patterns with smart defaults and one-click preset templates across Folder Automation, Cloud Local Folder Sync, and Cloud Sync Tasks, plus a minimum-savings guard for in-place compression.
+- **Creative Studio Presets**: Added editorial collage templates (including the 4-slot editorial arch), quick collage style presets, and Share Card presets with compact micro-previews.
+- **Interactive Menu Bar Drop Overlay**: Drag files directly onto the Menu Bar drop overlay with reliable drag-state cleanup.
+
+### Improved
+
+- **Visual Fidelity & Compact UI**: Pure exterior collage shadows without edge fringe, sharper ultra-large image previews, compact micro-previews across Settings, Collage, and Share Card, and streamlined icon-only template controls.
+- **Automation & Sync Performance**: Accelerated directory scanning, ignore-rule matching, and cloud sync activity indexing for large folder trees.
+- **Mac App Store Readiness**: Hardened StoreKit 2 entitlement handling and sandbox capability isolation.
+
+### Fixed
+
+- Fixed collage render priority-inversion hangs, slot clipping and drag-ghosting artifacts, and macOS 12 compatibility in Folder Automation rule editing.
+
 ## [1.1.0] - 2026-12-19
 
-### Added
+![Gloso 1.1.0 — Waterfall, Automation & Smarter Search](/visuals/changelog-1.1.0.webp)
+
+### New
 
 - **Editorial Waterfall Layout**: Browse your local Library and Cloud Storage in a virtualized, varied-width waterfall layout with keyboard navigation.
 - **Task-Based Folder Automation**: Manage watched-folder rules from a toolbar popover with parallel in-place compression, file filtering, auto-OCR, tagging, collection assignment, cloud auto-upload, and run history.
@@ -31,7 +53,7 @@ All notable releases of Gloso for macOS are documented in this file.
 
 ## [1.0.1] - 2026-12-17
 
-### Added
+### New
 
 - **Manage Permissions Window**: Standalone permissions guide aligned beside System Settings with drag-and-drop assistance.
 
@@ -47,7 +69,9 @@ All notable releases of Gloso for macOS are documented in this file.
 
 ## [1.0.0] - 2026-12-16
 
-### Added
+![Gloso 1.0.0 — The Complete Native macOS Visual Toolkit](/visuals/changelog-1.0.0.webp)
+
+### New
 
 - **Screen Capture & Markup**: Area, window, and scrolling capture with non-destructive blur, mosaic, highlights, arrows, step numbers, text, and crop, plus local Privacy Scan to redact sensitive details.
 - **Image & Video Optimization**: Local AVIF, WebP, PNG, JPEG, GIF, and HEIC compression and conversion with batch queues, watched folders, custom presets, metadata stripping, video compression, and Video-to-GIF.

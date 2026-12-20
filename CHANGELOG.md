@@ -2,6 +2,19 @@
 
 All notable releases of Gloso for macOS are documented in this file.
 
+## [1.1.2] - 2026-12-20
+
+### Improved
+
+- **Smooth Zoom Across Previews & Studio**: Smooth, cursor-anchored double-click and trackpad smart-zoom animations across Preview, Design, Share Card, Collage, and Markup, with `Option` + double-click zoom-out and reduced-motion support.
+- **Instant Preview Opening**: Eliminated first-frame flicker when opening local, comparison, design, and pinned previews.
+- **Pro Activation**: Automatically enables core Pro features upon first license activation while respecting your existing preferences.
+- **Performance, OCR & Stability**: Improved mixed-script OCR accuracy, network efficiency, licensing reliability, and overall stability.
+
+### Fixed
+
+- Fixed Collage double-click zoom interfering with slot asset replacement and inline text editing; zoom now triggers cleanly on empty backdrop double-clicks, `Option` + double-click, and trackpad smart-zoom.
+
 ## [1.1.1] - 2026-12-19
 
 ![Gloso 1.1.1 — Ignore Rules, Creative Presets & Sync Polish](/visuals/changelog-1.1.1.webp)
@@ -16,7 +29,6 @@ All notable releases of Gloso for macOS are documented in this file.
 
 - **Visual Fidelity & Compact UI**: Pure exterior collage shadows without edge fringe, sharper ultra-large image previews, compact micro-previews across Settings, Collage, and Share Card, and streamlined icon-only template controls.
 - **Automation & Sync Performance**: Accelerated directory scanning, ignore-rule matching, and cloud sync activity indexing for large folder trees.
-- **Mac App Store Readiness**: Hardened StoreKit 2 entitlement handling and sandbox capability isolation.
 
 ### Fixed
 

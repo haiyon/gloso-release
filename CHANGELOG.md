@@ -2,6 +2,26 @@
 
 All notable releases of Gloso for macOS are documented in this file.
 
+## [1.1.3] - 2026-12-21
+
+![Gloso 1.1.3 — Folder Automation, Resizable History & Clean Window Capture](/visuals/changelog-1.1.3.webp)
+
+### New
+
+- **Folder Automation**: Convert files to your chosen format during in-place compression and automatically update matching file references in the folder.
+- **Subfolder Depth**: Set a maximum scan depth when Subfolders is enabled, with rule options tailored to the selected file types.
+- **History Popovers**: Drag the edges or corners to resize Folder Automation and Cloud Sync Run History popovers without expanding the task list.
+
+### Improved
+
+- **Window Capture**: Cleaner captures of popovers, sheets, and translucent windows—no clipped edges, dimmed appearance, or background windows showing through.
+- **Features Window**: Redesigned with compact previews, clearer descriptions, colored icons, and a single Activate button.
+- **Translation & OCR**: Shorter error messages and quicker action buttons (`Retry`, `Edit Source`, `Language Packs`).
+
+### Fixed
+
+- Fixed a background crash when stopping Folder Automation tasks and improved overall reliability.
+
 ## [1.1.2] - 2026-12-20
 
 ### Improved

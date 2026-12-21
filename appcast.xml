@@ -6,6 +6,15 @@
     <description>Software updates for Gloso.</description>
     <language>en</language>
     <item>
+      <title>Version 1.1.3</title>
+      <link>https://gloso.app/download</link>
+      <sparkle:version>26122101</sparkle:version>
+      <sparkle:shortVersionString>1.1.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <pubDate>Mon, 21 Dec 2026 06:20:35 -0000</pubDate>
+      <enclosure url="https://dl.gloso.app/release/gloso-1.1.3-26122101.dmg" sparkle:edSignature="6O16oBsd+6yT/Xn+LdgO6YUbTBKzH7C+2FEGgL2tZfJlPVO6Gt8XHL65rvHK5qcmzDWF8LJ5dUgcnXQQcv5VAg==" length="34398808" type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.1.2</title>
       <link>https://gloso.app/download</link>
       <sparkle:version>26122001</sparkle:version>

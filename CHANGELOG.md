@@ -2,6 +2,16 @@
 
 All notable releases of Gloso for macOS are documented in this file.
 
+## [1.1.4] - 2026-12-21
+
+### Improved
+
+- Faster image imports, instant Inspector color palettes, and smoother responsiveness across large libraries, previews, and clipboard history.
+
+### Fixed
+
+- Improved stability when reading damaged or multi-frame images and restoring library data.
+
 ## [1.1.3] - 2026-12-21
 
 ![Gloso 1.1.3 — Folder Automation, Resizable History & Clean Window Capture](/visuals/changelog-1.1.3.webp)

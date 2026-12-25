@@ -25,5 +25,4 @@ A fast, local-first macOS toolkit for screen capture, image and video optimizati
 - **Website**: [gloso.app](https://gloso.app)
 - **Changelog**: [CHANGELOG.md](./CHANGELOG.md)
 - **Security**: [SECURITY.md](./SECURITY.md)
-- **Contact**: [hello@gloso.app](mailto:hello@gloso.app)
-- **Feedback & Issues**: Report bugs or request features in the **Issues** tab
+- **Support & Feedback**: [hello@gloso.app](mailto:hello@gloso.app)

@@ -2,6 +2,21 @@
 
 All notable releases of Gloso for macOS are documented in this file.
 
+## [1.1.5] - 2026-12-24
+
+![Gloso 1.1.5 — Capture Presets, Clipboard Filters & Automation Rules](/visuals/changelog-1.1.5.webp)
+
+### New
+
+- **Capture Presets**: Run post-process presets during capture with a grouped editor and live pipeline previews.
+- **Clipboard Filters**: Filter by source app, search with fuzzy and pinyin matching, and send items straight to OCR, Card Studio, or compression.
+- **Automation Rules**: Set minimum file size thresholds, filename conflict handling, and grouped batch notifications.
+
+### Improved
+
+- **Sharing & Cloud**: Faster sharing, batch upload progress with cancel and retry, and smoother similar-asset lookup.
+- **Performance & Reliability**: Smoother navigation in large libraries, cleaner preview toolbars, faster file cleanup, and safer network folder fallbacks.
+
 ## [1.1.4] - 2026-12-21
 
 ### Improved

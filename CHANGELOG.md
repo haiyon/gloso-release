@@ -2,6 +2,16 @@
 
 All notable releases of Gloso for macOS are documented in this file.
 
+## [1.1.6] - 2026-12-26
+
+### Improved
+
+- Lower background energy usage and smoother capture, compression, and previews.
+
+### Fixed
+
+- Minor fixes to clipboard search, capture, and previews.
+
 ## [1.1.5] - 2026-12-24
 
 ![Gloso 1.1.5 — Capture Presets, Clipboard Filters & Automation Rules](/visuals/changelog-1.1.5.webp)

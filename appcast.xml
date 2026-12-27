@@ -8,6 +8,43 @@
     <item>
       <title>Version 1.1.7</title>
       <link>https://gloso.app/download</link>
+      <sparkle:version>26122702</sparkle:version>
+      <sparkle:shortVersionString>1.1.7</sparkle:shortVersionString>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <pubDate>Sun, 27 Dec 2026 06:50:37 -0000</pubDate>
+      <description sparkle:format="markdown">### Improved
+
+- **Smaller Native Builds**: Dedicated Apple Silicon and Intel downloads with a smaller app and installer size.
+- **Workspace &amp; Library**: Clearer separation between Categories and Collections in the sidebar, cleaner list view columns, and refined File menu actions.
+- **System Monitor &amp; Localization**: Clearer memory pressure indicators in the Menu Bar and refined wording across all 16 languages.
+
+### Fixed
+
+- Minor fixes to Library list view, clipboard alignment, and settings.</description>
+      <enclosure url="https://dl.gloso.app/release/gloso-1.1.7-26122702-arm64.dmg" sparkle:edSignature="hKco8AwcnfQGLuCZgeeQz0+tdPPso2p3EODDZAGCM/PVMipTh9MG+zUU2TxmwXBlZtjXuQKjk1amJjQnc+zgAA==" length="13180909" type="application/octet-stream" />
+    </item>
+    <item>
+      <title>Version 1.1.7</title>
+      <link>https://gloso.app/download</link>
+      <sparkle:version>26122702</sparkle:version>
+      <sparkle:shortVersionString>1.1.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <pubDate>Sun, 27 Dec 2026 06:50:37 -0000</pubDate>
+      <description sparkle:format="markdown">### Improved
+
+- **Smaller Native Builds**: Dedicated Apple Silicon and Intel downloads with a smaller app and installer size.
+- **Workspace &amp; Library**: Clearer separation between Categories and Collections in the sidebar, cleaner list view columns, and refined File menu actions.
+- **System Monitor &amp; Localization**: Clearer memory pressure indicators in the Menu Bar and refined wording across all 16 languages.
+
+### Fixed
+
+- Minor fixes to Library list view, clipboard alignment, and settings.</description>
+      <enclosure url="https://dl.gloso.app/release/gloso-1.1.7-26122702-x86_64.dmg" sparkle:edSignature="QP5ZQ2ukjb56fh9n1zBYh+uCNH+jq9XBB2auWxwfUsA1j/WgGRcP9HekiD+KWO9GDKOnQhO4jrH1LNNz6+r4Cg==" length="15356461" type="application/octet-stream" />
+    </item>
+    <item>
+      <title>Version 1.1.7</title>
+      <link>https://gloso.app/download</link>
       <sparkle:version>26122701</sparkle:version>
       <sparkle:shortVersionString>1.1.7</sparkle:shortVersionString>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>

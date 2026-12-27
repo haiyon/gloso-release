@@ -2,6 +2,20 @@
 
 All notable releases of Gloso for macOS are documented in this file.
 
+## [1.1.7] - 2026-12-27
+
+![Gloso 1.1.7 — Smaller Native Builds & Workspace Polish](/visuals/changelog-1.1.7.webp)
+
+### Improved
+
+- **Smaller Native Builds**: Dedicated Apple Silicon and Intel downloads with a smaller app and installer size.
+- **Workspace & Library**: Clearer separation between Categories and Collections in the sidebar, cleaner list view columns, and refined File menu actions.
+- **System Monitor & Localization**: Clearer memory pressure indicators in the Menu Bar and refined wording across all 16 languages.
+
+### Fixed
+
+- Minor fixes to Library list view, clipboard alignment, and settings.
+
 ## [1.1.6] - 2026-12-26
 
 ### Improved

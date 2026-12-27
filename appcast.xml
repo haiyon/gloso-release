@@ -6,12 +6,56 @@
     <description>Software updates for Gloso.</description>
     <language>en</language>
     <item>
+      <title>Version 1.1.7</title>
+      <link>https://gloso.app/download</link>
+      <sparkle:version>26122701</sparkle:version>
+      <sparkle:shortVersionString>1.1.7</sparkle:shortVersionString>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <pubDate>Sun, 27 Dec 2026 06:15:07 -0000</pubDate>
+      <description sparkle:format="markdown">### Improved
+
+- **Smaller Native Builds**: Dedicated Apple Silicon and Intel downloads with a smaller app and installer size.
+- **Workspace &amp; Library**: Clearer separation between Categories and Collections in the sidebar, cleaner list view columns, and refined File menu actions.
+- **System Monitor &amp; Localization**: Clearer memory pressure indicators in the Menu Bar and refined wording across all 16 languages.
+
+### Fixed
+
+- Minor fixes to Library list view, clipboard alignment, and settings.</description>
+      <enclosure url="https://dl.gloso.app/release/gloso-1.1.7-26122701-arm64.dmg" sparkle:edSignature="G03rCka02/aI2ltPiJoG6/zcnYbFZq4gSGfq1Sr7maXAytwE9+6AfN3+F37z63q3UyAR0vypiyOo83FVUoO6AA==" length="13180665" type="application/octet-stream" />
+    </item>
+    <item>
+      <title>Version 1.1.7</title>
+      <link>https://gloso.app/download</link>
+      <sparkle:version>26122701</sparkle:version>
+      <sparkle:shortVersionString>1.1.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <pubDate>Sun, 27 Dec 2026 06:15:07 -0000</pubDate>
+      <description sparkle:format="markdown">### Improved
+
+- **Smaller Native Builds**: Dedicated Apple Silicon and Intel downloads with a smaller app and installer size.
+- **Workspace &amp; Library**: Clearer separation between Categories and Collections in the sidebar, cleaner list view columns, and refined File menu actions.
+- **System Monitor &amp; Localization**: Clearer memory pressure indicators in the Menu Bar and refined wording across all 16 languages.
+
+### Fixed
+
+- Minor fixes to Library list view, clipboard alignment, and settings.</description>
+      <enclosure url="https://dl.gloso.app/release/gloso-1.1.7-26122701-x86_64.dmg" sparkle:edSignature="Lt9/jZzO4Wags9CYIINCbhe/c9VNS7mxLuYv8Fbo4lc4lE8fIEX+Ytvh+/gYM8WGC33XXJx5wB31p2GbVk05Cw==" length="15358980" type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.1.6</title>
       <link>https://gloso.app/download</link>
       <sparkle:version>26122601</sparkle:version>
       <sparkle:shortVersionString>1.1.6</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <pubDate>Sat, 26 Dec 2026 07:24:08 -0000</pubDate>
+      <description sparkle:format="markdown">### Improved
+
+- Lower background energy usage and smoother capture, compression, and previews.
+
+### Fixed
+
+- Minor fixes to clipboard search, capture, and previews.</description>
       <enclosure url="https://dl.gloso.app/release/gloso-1.1.6-26122601.dmg" sparkle:edSignature="MdAYMu7I3LBx88mycCUU6WqOYPkzrnHUtvQPxZydfOFQaJBt5XU7TGGACSzqrCu3FKynFD4TPC8XyHAiiUgWDQ==" length="37282456" type="application/octet-stream" />
     </item>
     <item>
@@ -21,6 +65,16 @@
       <sparkle:shortVersionString>1.1.5</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <pubDate>Fri, 25 Dec 2026 00:59:57 -0000</pubDate>
+      <description sparkle:format="markdown">### New
+
+- **Capture Presets**: Run post-process presets during capture with a grouped editor and live pipeline previews.
+- **Clipboard Filters**: Filter by source app, search with fuzzy and pinyin matching, and send items straight to OCR, Card Studio, or compression.
+- **Automation Rules**: Set minimum file size thresholds, filename conflict handling, and grouped batch notifications.
+
+### Improved
+
+- **Sharing &amp; Cloud**: Faster sharing, batch upload progress with cancel and retry, and smoother similar-asset lookup.
+- **Performance &amp; Reliability**: Smoother navigation in large libraries, cleaner preview toolbars, faster file cleanup, and safer network folder fallbacks.</description>
       <enclosure url="https://dl.gloso.app/release/gloso-1.1.5-26122401.dmg" sparkle:edSignature="FzWnyPowwVm2QLEyBUR0Cabp/E0Sr7M4e4gHgZ5KqWr+NsZlRaGfZk8Vihmvui/PAkLxMISI+k1JvhXao8IJDA==" length="37235047" type="application/octet-stream" />
     </item>
     <item>
@@ -30,6 +84,13 @@
       <sparkle:shortVersionString>1.1.4</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <pubDate>Mon, 21 Dec 2026 14:21:26 -0000</pubDate>
+      <description sparkle:format="markdown">### Improved
+
+- Faster image imports, instant Inspector color palettes, and smoother responsiveness across large libraries, previews, and clipboard history.
+
+### Fixed
+
+- Improved stability when reading damaged or multi-frame images and restoring library data.</description>
       <enclosure url="https://dl.gloso.app/release/gloso-1.1.4-26122102.dmg" sparkle:edSignature="zjsKgH10pRduOTgAb/mytDILjI+fBU+XFUBalCByFKnFaZJylERrybDROrC8xTtp1a5V1l9cY3tl91WAjj7+Cw==" length="34804112" type="application/octet-stream" />
     </item>
     <item>

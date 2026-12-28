@@ -2,6 +2,17 @@
 
 All notable releases of Gloso for macOS are documented in this file.
 
+## [1.1.8] - 2026-12-30
+
+### Improved
+
+- Zero background activity when Clipboard History is off, with automatic exclusion for Apple Passwords.
+- Faster multi-page PDF privacy scanning and clearer redaction notices.
+
+### Fixed
+
+- Minor UI and settings fixes.
+
 ## [1.1.7] - 2026-12-27
 
 ![Gloso 1.1.7 — Smaller Native Builds & Workspace Polish](/visuals/changelog-1.1.7.webp)

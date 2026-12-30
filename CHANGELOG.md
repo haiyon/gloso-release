@@ -2,6 +2,21 @@
 
 All notable releases of Gloso for macOS are documented in this file.
 
+## [1.1.9] - 2026-12-30
+
+### New
+
+- Combined Categories and Collections into manual and smart collections with automatic hiding when empty and lossless conversion between types.
+
+### Improved
+
+- Added `Cmd+0` 100% zoom toggle and sharper previews, captures, and card edges.
+- Refined labels across all 16 languages and compact icons in Settings.
+
+### Fixed
+
+- Fixed Clipboard History search focus and minor UI issues.
+
 ## [1.1.8] - 2026-12-28
 
 ### Improved

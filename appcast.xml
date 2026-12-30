@@ -6,6 +6,49 @@
     <description>Software updates for Gloso.</description>
     <language>en</language>
     <item>
+      <title>Version 1.1.9</title>
+      <link>https://gloso.app/download</link>
+      <sparkle:version>26123001</sparkle:version>
+      <sparkle:shortVersionString>1.1.9</sparkle:shortVersionString>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <pubDate>Wed, 30 Dec 2026 04:05:21 -0000</pubDate>
+      <description sparkle:format="markdown">### New
+
+- Combined Categories and Collections into manual and smart collections with automatic hiding when empty and lossless conversion between types.
+
+### Improved
+
+- Added `Cmd+0` 100% zoom toggle and sharper previews, captures, and card edges.
+- Refined labels across all 16 languages and compact icons in Settings.
+
+### Fixed
+
+- Fixed Clipboard History search focus and minor UI issues.</description>
+      <enclosure url="https://dl.gloso.app/release/gloso-1.1.9-26123001-arm64.dmg" sparkle:edSignature="FgO8W7Y4gZv9dgpv+wh+asJGp5Ye6GMotshPIl/cmmapDsVTrb0sl/abzAYITeJtEAZ/uTqkYZ6OHDqA0WOKDg==" length="13201357" type="application/octet-stream" />
+    </item>
+    <item>
+      <title>Version 1.1.9</title>
+      <link>https://gloso.app/download</link>
+      <sparkle:version>26123001</sparkle:version>
+      <sparkle:shortVersionString>1.1.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <pubDate>Wed, 30 Dec 2026 04:05:21 -0000</pubDate>
+      <description sparkle:format="markdown">### New
+
+- Combined Categories and Collections into manual and smart collections with automatic hiding when empty and lossless conversion between types.
+
+### Improved
+
+- Added `Cmd+0` 100% zoom toggle and sharper previews, captures, and card edges.
+- Refined labels across all 16 languages and compact icons in Settings.
+
+### Fixed
+
+- Fixed Clipboard History search focus and minor UI issues.</description>
+      <enclosure url="https://dl.gloso.app/release/gloso-1.1.9-26123001-x86_64.dmg" sparkle:edSignature="5+oMuZeziK0OxH8nhnXzN8rHIcJtr0Kn7b+BRW/sdYlA2UF+dk9RhglJlsdJeoePU1IyJGaDuxrhqBisq01RDw==" length="15255997" type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.1.8</title>
       <link>https://gloso.app/download</link>
       <sparkle:version>26122801</sparkle:version>
